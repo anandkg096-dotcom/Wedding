@@ -130,24 +130,27 @@
 
         .btn {
             text-decoration: none;
-            padding: 13px 28px;
+            padding: 13px 26px;
             border-radius: 14px;
             font-weight: 600;
             font-size: 0.95rem;
             transition: all 0.3s ease;
             cursor: pointer;
             border: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
         }
 
-        .btn-primary {
-            background: linear-gradient(135deg, #6366f1, #ec4899);
+        .btn-whatsapp {
+            background: linear-gradient(135deg, #22c55e, #16a34a);
             color: #ffffff;
-            box-shadow: 0 10px 20px -5px rgba(99, 102, 241, 0.5);
+            box-shadow: 0 10px 20px -5px rgba(34, 197, 94, 0.45);
         }
 
-        .btn-primary:hover {
+        .btn-whatsapp:hover {
             transform: translateY(-3px);
-            box-shadow: 0 15px 25px -5px rgba(236, 72, 153, 0.6);
+            box-shadow: 0 15px 25px -5px rgba(34, 197, 94, 0.65);
         }
 
         .btn-secondary {
@@ -185,8 +188,8 @@
         <p>मेरी डिजिटल दुनिया में आपका स्वागत है। यहाँ आप मेरे प्रोजेक्ट्स, क्रिएटिव आइडियाज और संपर्क जानकारी देख सकते हैं।</p>
         
         <div class="btn-group">
-            <a href="mailto:anandkg096@gmail.com" class="btn btn-primary">संपर्क करें (Contact)</a>
-            <button onclick="showMessage()" class="btn btn-secondary">Hello बोलें 👋</button>
+            <a href="https://wa.me/919696682902" target="_blank" class="btn btn-whatsapp">WhatsApp करें 💬</a>
+            <a href="mailto:anandkg096@gmail.com" class="btn btn-secondary">Email भेजें ✉️</a>
         </div>
 
         <div class="footer">
@@ -203,10 +206,6 @@
             greetingEl.textContent = "🌤️ Good Afternoon & Welcome";
         } else {
             greetingEl.textContent = "🌙 Good Evening & Welcome";
-        }
-
-        function showMessage() {
-            alert("नमस्ते! Anand के पेज पर आने के लिए धन्यवाद। 😊");
         }
     </script>
 
